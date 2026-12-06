@@ -92,6 +92,52 @@ $$
 $$
 ```
 
+### 矢量符号
+
+物理量中的矢量一律加粗，标量保持斜体，不得混用。
+
+- 拉丁字母用 `\mathbf{}`：`\mathbf{B}`、`\mathbf{E}`、`\mathbf{j}`、`\mathbf{v}`、`\mathbf{k}`。
+- 希腊字母用 `\boldsymbol{}`：`\boldsymbol{\xi}`、`\boldsymbol{\Gamma}`、`\boldsymbol{\kappa}`。
+- 带下标的矢量写成 `\mathbf{B}_{0}`、`\mathbf{v}_{\parallel}`；下标本身不加粗。
+
+判断标准：
+
+| 矢量（加粗） | 标量（不加粗） |
+| --- | --- |
+| 磁场 B、电场 E、电流密度 j、速度 v/u | 压强 p、温度 T、密度 n |
+| 矢势 A、力 F、等效力 K、波矢 k | 磁场大小 B、能量 E、速率 v |
+| 单位矢量 e_r、e_θ、e_φ、b、n | 环径比 A、波数 k、大半径 R |
+| 热流 q、粒子通量 Γ、曲率 κ、位移 ξ | 安全因子 q、分布函数 F、动能 K |
+| 位置矢量 r、宏观速度 V、微扰场 Q | 体积 V、时间 t、磁通 φ/ψ |
+
+要点：
+
+1. 参与 `\times`、`\cdot`、`\nabla \times`、`\nabla \cdot` 的量通常是矢量。
+2. 与已知矢量并列运算（`j \times B`、`E + v \times B`）的是矢量。
+3. 带方向下标的量是分量，一般不加粗：`B_θ`、`E_r`、`v_\parallel`、`j_\perp`。
+4. `B^{2}`、`|B|`、作分母的 `B` 表示大小，不加粗。
+5. `\mathrm{}`、`\text{}` 里的单位和文字不动。
+6. 已经加粗的不重复加粗。
+
+示例：
+
+```markdown
+改动前：\nabla p = \frac{1}{c} j \times B
+改动后：\nabla p = \frac{1}{c} \mathbf{j} \times \mathbf{B}
+
+改动前：B = B_{\theta}e_{\theta}
+改动后：\mathbf{B} = B_{\theta}\mathbf{e}_{\theta}
+
+保持不变：\rho_{1} = \frac{m_{1} v_{1} c}{Z_{1} e B}
+（B 是磁场大小，v_1 是速度分量，均为标量）
+```
+
+常见错误：
+
+- 把速度 OCR 成 `\nu`（希腊字母）后加粗，得到 `\boldsymbol{\nu}`。速度应写作 `v`，加粗为 `\mathbf{v}`；`\nu` 只用于碰撞频率。
+- 把单位当矢量加粗，如 `\mathbf{k}\mathbf{e}\mathbf{V}`，应为 `\mathrm{keV}`。
+- 把下标分量加粗，如 `\mathbf{B}_{\theta}`，应保留 `B_{\theta}`。
+
 ## 六、写作流程
 
 1. 定位原文相关段落，列出关键事实、公式、数据。
@@ -106,6 +152,7 @@ $$
 - [ ] 只有 `## 正文` 和 `## 关联` 两个二级标题。
 - [ ] 关键事实、数据、结论公式齐全。
 - [ ] 公式符号有定义，单位正确。
+- [ ] 矢量符号加粗正确（`\mathbf{}`/`\boldsymbol{}`），标量没有被误加粗。
 - [ ] 关联全是名词，没有解释句。
 - [ ] 无第一人称、无空泛评价、无大段原文照抄。
 - [ ] 无明显 OCR 错误。

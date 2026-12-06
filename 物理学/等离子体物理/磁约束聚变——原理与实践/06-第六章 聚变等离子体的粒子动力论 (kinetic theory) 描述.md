@@ -28,10 +28,10 @@ $$
 \omega_{\mathrm{p}j} = \left(\frac{4\pi n_{j}e^{2}Z_{j}}{m_{j}}\right)^{1/2} \quad (6.1)
 $$
 
-如果把要考虑的一个粒子看成试验粒子，若它是正离子，则在其周围将形成一个电子云；反之，若试验粒子是电子，则它将排开一部分周围电子，使周围形成一个离子云。结果，试验粒子自身的库仑电势将受到这些云的屏蔽，这个性质在关于电介质的研究中已经清楚。对等离子体，利用粒子动力论方程描述，可以推导出具有任意运动速度的非相对论性带电粒子在等离子体中运动时周围静电势的公式[1](由于磁约束聚变等离子体的温度范围远达不到相对论性效应起作用的参数区，其中的粒子运动完全可以用牛顿力学来描述。只有在用微波加热的特殊情况下，部分高能电子的运动要用相对论力学来描述)。简言之，快速运动的粒子不存在库仑屏蔽，而速度慢于本底等离子体电子热速度的粒子，将受到库仑屏蔽。空间一点(其位置矢量为$x$) $x'$处电量为$q_j$的粒子的电势为
+如果把要考虑的一个粒子看成试验粒子，若它是正离子，则在其周围将形成一个电子云；反之，若试验粒子是电子，则它将排开一部分周围电子，使周围形成一个离子云。结果，试验粒子自身的库仑电势将受到这些云的屏蔽，这个性质在关于电介质的研究中已经清楚。对等离子体，利用粒子动力论方程描述，可以推导出具有任意运动速度的非相对论性带电粒子在等离子体中运动时周围静电势的公式[1](由于磁约束聚变等离子体的温度范围远达不到相对论性效应起作用的参数区，其中的粒子运动完全可以用牛顿力学来描述。只有在用微波加热的特殊情况下，部分高能电子的运动要用相对论力学来描述)。简言之，快速运动的粒子不存在库仑屏蔽，而速度慢于本底等离子体电子热速度的粒子，将受到库仑屏蔽。空间一点(其位置矢量为$\mathbf{x}$) $\mathbf{x}'$处电量为$q_j$的粒子的电势为
 
 $$
-\phi(x,t) = \frac{q_{j}}{|x-x'|}\exp\left(-\frac{|x-x'|}{\lambda_{\mathrm{D}j}}\right) \quad (6.2)
+\phi(\mathbf{x},t) = \frac{q_{j}}{|\mathbf{x}-\mathbf{x}'|}\exp\left(-\frac{|\mathbf{x}-\mathbf{x}'|}{\lambda_{\mathrm{D}j}}\right) \quad (6.2)
 $$
 
 式中$\lambda_{\mathrm{D}j}$为$j$类粒子的德拜(Debye)屏蔽距离，也称德拜长度
@@ -114,7 +114,7 @@ $$
 \end{array} \quad (6.11)
 $$
 
-![图6.1](pic/6.1.png)
+![图6.1](assets/6.1.png)
 
 **图6.1** 质心系中带电粒子相互作用时轨迹图
 
@@ -332,7 +332,7 @@ $$
 \mu = \frac{mv_{\perp}^{2}}{2B} \quad (6.39)
 $$
 
-![图6.2](pic/6.2.png)
+![图6.2](assets/6.2.png)
 
 **图6.2** 回转中心坐标系
 
@@ -411,7 +411,7 @@ $$
 \geq1-\frac{r}{R} \quad (6.49)
 $$
 
-![图6.3](pic/6.3.png)
+![图6.3](assets/6.3.png)
 
 **图6.3** 托卡马克中典型的捕获粒子轨道
 
@@ -797,7 +797,7 @@ $$
 其中与碰撞有关的积分定义为:
 
 $$
-G_{\mathrm{c}} = \int \mathrm{d}^{3}\nu \frac{1}{2} m\nu^{2}\nu C(-\rho \cdot \nabla F_{\mathrm{M}}) \tag{6.93}
+\mathbf{G}_{\mathrm{c}} = \int \mathrm{d}^{3}\nu \frac{1}{2} m\nu^{2}\nu C(-\boldsymbol{\rho} \cdot \nabla F_{\mathrm{M}}) \tag{6.93}
 $$
 
 近似的估计给出
@@ -892,7 +892,7 @@ $$
 对于非常接近磁轴的区域,以上结果也需作重大修正[10]。首先看到,根据小轨道偏离理论得出的结果,存在下述不正确的结论:(1)在接近磁轴时,捕获粒子数趋于零,这已在上一小节中讨论,但这一结论对新经典输运的表现为,由于式(6.105)中的无量纲碰撞参数在接近磁轴时发散,因此,磁轴附近一定属于坪区,这一结论是不正确的;(2)香蕉区输运系数在接近磁轴时发散,这一结论也是不正确的。通过求解有限轨道条件下的漂移粒子动力论方程,可以得到严格的结果,以新经典离子热导率为例,定义横越磁面的热流通量的平均值为
 
 $$
-\langle q\cdot \nabla \psi \rangle = -n_{i}\chi_{\nu}\frac{\mathrm{d}T_{i}}{\mathrm{d}\psi} \tag{6.107}
+\langle \mathbf{q}\cdot \nabla \psi \rangle = -n_{i}\chi_{\nu}\frac{\mathrm{d}T_{i}}{\mathrm{d}\psi} \tag{6.107}
 $$
 
 则
@@ -902,7 +902,7 @@ $$
 $$
 
 这一表示式与一维情况下具有不同的量纲关系,使用时应予注意。
-![图6.4](pic/6.4.png)
+![图6.4](assets/6.4.png)
 
 **图6.4** 新经典输运系数随碰撞参数的变化[8]
 
@@ -953,25 +953,25 @@ $$
 考虑一个单色平面电磁波,其电场矢量为
 
 $$
-E(r,t) = E(\omega ,k)\exp [\mathrm{i}(k\cdot r - \omega t)] \tag{6.114}
+\mathbf{E}(\mathbf{r},t) = \mathbf{E}(\omega ,\mathbf{k})\exp [\mathrm{i}(\mathbf{k}\cdot \mathbf{r} - \omega t)] \tag{6.114}
 $$
 
 由麦克斯韦方程
 
 $$
-\nabla \times \pmb {B} = \frac{4\pi}{c} j + \frac{1}{c}\frac{\partial\pmb{E}}{\partial t} = \frac{1}{c}\frac{\partial\pmb{D}}{\partial t} \tag{6.115}
+\nabla \times \pmb {B} = \frac{4\pi}{c} \mathbf{j} + \frac{1}{c}\frac{\partial\pmb{E}}{\partial t} = \frac{1}{c}\frac{\partial\pmb{D}}{\partial t} \tag{6.115}
 $$
 
 得到电位移矢量$\pmb{D}$与电场矢量$\pmb{E}$间的关系,由介电张量定义为:
 
 $$
-D(\omega ,k) = \vec{\epsilon} (\omega ,k)E(\omega ,k) = E(\omega ,k) + \frac{4\pi\mathrm{i}}{\omega} j(\omega ,k) \tag{6.116}
+\mathbf{D}(\omega ,\mathbf{k}) = \vec{\epsilon} (\omega ,\mathbf{k})\mathbf{E}(\omega ,\mathbf{k}) = \mathbf{E}(\omega ,\mathbf{k}) + \frac{4\pi\mathrm{i}}{\omega} \mathbf{j}(\omega ,\mathbf{k}) \tag{6.116}
 $$
 
-上式中的定义是具有普遍性的,与采用何种近似来描述等离子体的性质无关。但是电流密度$j$的具体表示式与等离子体模型有关。在冷等离子体或流体模型中
+上式中的定义是具有普遍性的,与采用何种近似来描述等离子体的性质无关。但是电流密度$\mathbf{j}$的具体表示式与等离子体模型有关。在冷等离子体或流体模型中
 
 $$
-j = \sum_{s}j_{s} = \sum_{s}n_{s}q_{s}v_{s} \tag{6.117}
+\mathbf{j} = \sum_{s}\mathbf{j}_{s} = \sum_{s}n_{s}q_{s}\mathbf{v}_{s} \tag{6.117}
 $$
 
 设沿$z$轴有一均匀磁场$\pmb {B} = B_{0}z$ ,先解出均匀磁场中$s$类粒子的运动速度的表示式,定义
@@ -1290,7 +1290,7 @@ $$
 
 在考虑等离子体温度效应时,在密度和温度较高的区域,慢波将转化成离子等离子体波,此时波的能量很容易通过离子的朗道衰减被离子所吸收。以上性质可以从图6.5中更形象地看出[14]。
 
-![图6.5](pic/6.5.png)
+![图6.5](assets/6.5.png)
 
 **图6.5** 两支低杂波的垂直折射率随等离子体密度的变化[14]
 
@@ -1313,13 +1313,13 @@ $$
 当波的频率接近带电粒子的回旋频率而且波的电场的偏振方向与带电粒子的回转方向相同时,带电粒子将因波电场的不断加速而增大能量,而波场本身的储能将减小,这就是回旋衰减的基本物理机制。带电粒子被波场加速的能量变化率为
 
 $$
-\frac{\mathrm{d}w}{\mathrm{d}t} = qv\cdot E \tag{6.166}
+\frac{\mathrm{d}w}{\mathrm{d}t} = q\mathbf{v}\cdot \mathbf{E} \tag{6.166}
 $$
 
 先用一个简化的模型进行估算,设波是线偏振的
 
 $$
-E = \hat{x} E\cos (k_{\perp}x - \omega t),\quad x = \rho \sin (\Omega t + \phi) \tag{6.167}
+\mathbf{E} = \hat{x} E\cos (k_{\perp}x - \omega t),\quad x = \rho \sin (\Omega t + \phi) \tag{6.167}
 $$
 
 可计算出
@@ -1337,7 +1337,7 @@ $$
 时将产生一个正比于$\rho J_{n}(k_{\perp}\rho)\cos [(n\pm 1)\phi ]$的久期项,也就是说,粒子得到波的加速。考虑圆偏振波并对全部粒子求平均,因这一机制而吸收的波功率密度为
 
 $$
-p = E\cdot j = \sum n_{i}q_{i}v_{i}\cdot E \tag{6.170}
+p = \mathbf{E}\cdot \mathbf{j} = \sum n_{i}q_{i}\mathbf{v}_{i}\cdot \mathbf{E} \tag{6.170}
 $$
 
 因实际上波具有相速度,能够保持与波电场共振相互作用的仅仅是那些运动速度与波的相速度接近的粒子。要计算这些粒子对波的吸收功率密度,需要知道热等离子体的介电张量的表示式,推导这些表示式要用很大的篇幅,但可以很容易地从有关等离子体波的专著中找到,此处仅引入结果[12]
@@ -1377,7 +1377,7 @@ $$
 考虑一个平面线偏振波
 
 $$
-E = \hat{z} E\cos (k z - \omega t) \tag{6.175}
+\mathbf{E} = \hat{z} E\cos (k z - \omega t) \tag{6.175}
 $$
 
 那些沿$z$轴以速度$v_{z} \approx \omega / k$运动的粒子将与波有较大的能量交换,求解波场中粒子运动方程,可得粒子的平均能量增加率为
@@ -1934,7 +1934,7 @@ $$
 对捕获电子的线性化微扰动力论方程要单独写出和求解
 
 $$
-\frac{\partial \delta f_{T}}{\partial t} + \frac{c}{B} (b \times \nabla \phi) \cdot \nabla F_{T} = -\nu_{\mathrm{eff}} \left(\delta f_{T} - \frac{e \phi}{T_{e}} F_{T}\right)
+\frac{\partial \delta f_{T}}{\partial t} + \frac{c}{B} (\mathbf{b} \times \nabla \phi) \cdot \nabla F_{T} = -\nu_{\mathrm{eff}} \left(\delta f_{T} - \frac{e \phi}{T_{e}} F_{T}\right)
 \quad (6.246)
 $$
 
@@ -2025,7 +2025,7 @@ $$
 
 有一些研究利用 6.5 节中公式 (6.192) 和 (6.193) 直接计算反常输运粒子流和热流。例如对非碰撞捕获电子模, 其不稳定条件由等离子体的压强梯度和电子的环形漂移运动的相互作用所致, 考比 (Coppi) 称其为普适模 (ubiquitous mode) [23], 因为这两个条件对所有的托卡马克或其它环形约束系统都存在。采用回旋动力论方程, 对具体的托卡马克位形, 可求出模的线性不稳定频率和增长率, 它们是压强梯度参数、磁剪切量等的函数, 用数值方法可以算出这些依赖关系。这种不稳定模主要在环曲率区域 (环的外侧) 发展起来, 具有气球模特征, 其实频与增长率同量级, 都在$(c_{s} / L_{n})$范围, 这里$c_{s}$是离子声速, 依赖于不同的$\eta_{1}$值, 模的实频和增长率随参数$b_{\theta}$的关系如图 6.6 中(a), (b) 所示。
 
-![图6.6](pic/6.6.png)
+![图6.6](assets/6.6.png)
 
 **图6.6** 非碰撞捕获电子模的实频 (a) 及增长率 (b) 随参数$b_{\theta}$的变化 〔23〕
 
@@ -2051,26 +2051,26 @@ $$
 因此,离子在一个回旋半径范围内可以穿越很多磁岛,为了解形成这种磁岛链的物理条件,先分析圆柱近似下的结果。离子和电子的流体运动方程各为
 
 $$
-n m_{1}\frac{\mathrm{d}v_{1}}{\mathrm{d}t} = -\nabla p_{1} + n e E + \frac{n e}{c}v_{1}\times B
+n m_{1}\frac{\mathrm{d}\mathbf{v}_{1}}{\mathrm{d}t} = -\nabla p_{1} + n e \mathbf{E} + \frac{n e}{c}\mathbf{v}_{1}\times \mathbf{B}
 \quad (6.259)
 $$
 
 $$
-\nabla p_{e} = -n e E - \frac{n e}{c}\nu_{e}\times B
+\nabla p_{e} = -n e \mathbf{E} - \frac{n e}{c}\nu_{e}\times \mathbf{B}
 \quad (6.260)
 $$
 
 设电场仅为扰动部分
 
 $$
-E = -\nabla \phi +\frac{1}{c} e_{z}\frac{\partial\psi}{\partial t}
+\mathbf{E} = -\nabla \phi +\frac{1}{c} \mathbf{e}_{z}\frac{\partial\psi}{\partial t}
 \quad (6.261)
 $$
 
 磁场由平衡磁场及扰动磁场组成,但具有螺旋对称性,故可以用流函数$\psi (r,\theta - q\phi)$表示
 
 $$
-B = B_{e}e_{e} + e_{e}\times \nabla \psi
+\mathbf{B} = B_{e}\mathbf{e}_{e} + \mathbf{e}_{e}\times \nabla \psi
 \quad (6.262)
 $$
 
@@ -2091,12 +2091,12 @@ $$
 式中$x = r - r_{s}$ , $\kappa = - (d n_{0} / \mathrm{d}x) / n_{0}$ ,则由连续性方程及其它麦氏方程,可以得出一组描述微撕裂模的非线性方程
 
 $$
-\frac{\partial\psi}{\partial t} +\nu_{e}\frac{1}{r}\frac{\partial\psi}{\partial\theta} = \frac{1 + \tau}{\tau} D_{B}B\cdot \nabla \overline{{\phi}}
+\frac{\partial\psi}{\partial t} +\nu_{e}\frac{1}{r}\frac{\partial\psi}{\partial\theta} = \frac{1 + \tau}{\tau} D_{B}\mathbf{B}\cdot \nabla \overline{{\phi}}
 \quad (6.265)
 $$
 
 $$
-\frac{\partial\overline{{\phi}}}{\partial t} -\nu_{e}\frac{1}{r}\frac{\partial\overline{{\phi}}}{\partial\theta} = -L B\cdot \nabla \Delta_{\perp}\psi
+\frac{\partial\overline{{\phi}}}{\partial t} -\nu_{e}\frac{1}{r}\frac{\partial\overline{{\phi}}}{\partial\theta} = -L \mathbf{B}\cdot \nabla \Delta_{\perp}\psi
 \quad (6.266)
 $$
 
@@ -2131,7 +2131,7 @@ $$
 
 所描述的磁岛链如图6.7所示。
 
-![图6.7](pic/6.7.png)
+![图6.7](assets/6.7.png)
 
 **图6.7** 圆柱位形中磁岛链
 
